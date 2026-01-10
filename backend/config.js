@@ -1,19 +1,19 @@
 const COMBINATIONS = {
   STRAIGHT: {
     name: "Straight",
-    multiplier: 5,
+    multiplier: 2.7,
   },
   BALUT: {
     name: "Balut",
-    multiplier: 4,
+    multiplier: 2,
   },
   FULLHOUSE: {
     name: "Full House",
-    multiplier: 3,
+    multiplier: 1.8,
   },
   PAIR: {
     name: "Pair",
-    multiplier: 2,
+    multiplier: 1.15,
   },
   OTHER: {
     name: "Other",
