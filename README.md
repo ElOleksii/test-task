@@ -2,9 +2,9 @@
 
 ## Tech Stack
 
-- [cite_start]**Frontend**: Vue.js
-- [cite_start]**Backend**: Node.js Express
-- [cite_start]**Database**: SQLite
+- **Frontend**: Vue.js
+- **Backend**: Node.js Express
+- **Database**: SQLite
 
 ## 🚀 How to Run
 
@@ -16,8 +16,13 @@ Open your terminal and navigate to the backend folder:
 cd backend
 npm install
 npm run start
+```
 
+### 2. Frontend
 
+Open another terminal and navigate to the frontend folder:
+
+```bash
 cd frontend
 npm install
 npm run dev
